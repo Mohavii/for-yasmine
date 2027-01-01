@@ -18,7 +18,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: mkdir site && cp index.html song.bin song-disk.bin site/
+      - run: mkdir site && cp -r index.html song.bin song-disk.bin v site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
